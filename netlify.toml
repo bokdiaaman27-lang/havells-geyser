@@ -1,0 +1,9 @@
+# Netlify publishes the "site" folder as-is (no build step).
+[build]
+  publish = "site"
+  command = ""
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
